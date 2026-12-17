@@ -2,6 +2,8 @@
 
 General overview of an n8n automation built for a made-to-order fashion retailer. Workflow files and business details are private.
 
+**[High-level design and flow diagrams](HLD.md)**
+
 ## The commercial task
 
 Shoppers start a checkout and leave. Following up by hand is easy to forget and easy to overdo.
